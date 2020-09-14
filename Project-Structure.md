@@ -1,2 +1,2 @@
 ssldkjfsdlkf
-![image]("./docs/project-strucutre/project-structure.png")
+![image](/docs/project-structure/project-structure.png)
