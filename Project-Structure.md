@@ -1,1 +1,1 @@
-![](../docs/project-strucutre/project-structure.png)
+![](./docs/project-strucutre/project-structure.png)
