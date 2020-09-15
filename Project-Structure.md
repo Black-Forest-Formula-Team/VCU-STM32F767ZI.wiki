@@ -4,7 +4,7 @@ The project contains the following files:
 
 * **Core**: <br> Contains main source code. Generated folder.
 
-  * **BFFT**: <br> Source code that is written for the VCU by the BFF team. Contains source as well as header files.
+  * **BFFT**: <br> Source code that is written for the VCU by the BFF team. Contains C++ source as well as header files.
     * **device**: <br> Device layer. Contains device classes.
     * **double-buffering**: <br> Contains implementation for the data ingestion and caching using double buffering approach.
     * **frutil**: <br> Stands for FreeRTOS Utils. Contains C++ code that wraps the FreeRTOS C-API-functions for more convenient use in C++ code.
