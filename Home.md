@@ -12,3 +12,4 @@ Welcome to the VCU-STM32F767ZI wiki!
 * **Driver Interface**: Work out an interface specification with the driver interface team.
 * **Drive Control / Torque Vectoring**: Work out an interface specification with the drive control and torque vectoring team.
 * **Sensors**: The collections of sensors to be used is currently unknown. Therefore it is not known how these sensors will be attached to the VCU and communicated with.
+* **Hardware in Loop Testing**: Test software with HiL test box.
