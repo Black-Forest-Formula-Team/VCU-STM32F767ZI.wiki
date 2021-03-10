@@ -9,7 +9,16 @@ The μLC-Test-System is a Hardware-in-the-Loop System from Bosch. It is going to
 2. Connect the μLC-Box by USB with your Computer
 3. Provide 12V or 24V with a power source
 4. Start the MicroLC Software and select the **real device**
+5. Create a new project
 
 # Testing the CAN-Communication of the ECU
-The μLC-Test-System provides two CAN-Channels (CAN0 & CAN1). 
+The μLC-Test-System provides two CAN-Channels (CAN0 & CAN1). The followinig description is for **CAN0**.
+
+1. Connect the CAN High and CAN Low inputports of the μLC-Box with the CAN H and CAN L Pins of your CAN transceiver.
+2. Connect the 3.3V, GND, RX, TX of your CAN-transceiver with the ECU
+   here is the pin assignment of the STM32-F767ZI:
+![Pin assignment for the ECU](https://github.com/Black-Forest-Formula-Team/VCU-STM32F767ZI/blob/master/img/pin_assignment.png)
+
+
+ 
 
