@@ -16,7 +16,7 @@ The μLC-Test-System provides two CAN-Channels (CAN0 & CAN1). The followinig des
 
 1. Connect the CAN High and CAN Low inputports of the μLC-Box with the CAN H and CAN L Pins of your CAN transceiver.
 2. Connect the 3.3V, GND, RX, TX of your CAN-transceiver with the ECU
-   here is the pin assignment of the STM32-F767ZI and the test set-up:
+   here are the pin outs of the STM32-F767ZI and the test set-up:
 
 
 [[https://github.com/Black-Forest-Formula-Team/VCU-STM32F767ZI/blob/master/img/pin_assignment.png|width=400px]]
@@ -27,7 +27,9 @@ The μLC-Test-System provides two CAN-Channels (CAN0 & CAN1). The followinig des
 5. Set up the CAN-Window to observe the CAN-Channel like this:
 ![Set up CAN-Window](https://github.com/Black-Forest-Formula-Team/VCU-STM32F767ZI/blob/master/img/CAN_Window.png)
 
+6. Set up the Baudrate on the ECU in the STM32 IDE
+6.1 Open BFFT_VCU_V1.ioc
+6.2 Pinout & Configuration --> Connectivity --> CAN1 --> Parameter Settings
+6.3 For a Baudrate of 1000kbit/s set the Bit Timings as followed:
 
-
- 
-
+![Bitrate for the ECU](https://github.com/Black-Forest-Formula-Team/VCU-STM32F767ZI/blob/master/img/BitRate.png)
