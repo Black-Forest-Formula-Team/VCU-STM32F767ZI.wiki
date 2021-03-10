@@ -28,8 +28,8 @@ The μLC-Test-System provides two CAN-Channels (CAN0 & CAN1). The followinig des
 ![Set up CAN-Window](https://github.com/Black-Forest-Formula-Team/VCU-STM32F767ZI/blob/master/img/CAN_Window.png)
 
 6. Set up the Baudrate on the ECU in the STM32 IDE
- 6.1 Open BFFT_VCU_V1.ioc
- 6.2 Pinout & Configuration --> Connectivity --> CAN1 --> Parameter Settings
- 6.3 For a Baudrate of 1000kbit/s set the Bit Timings as followed:
+ * Open BFFT_VCU_V1.ioc
+ * Pinout & Configuration --> Connectivity --> CAN1 --> Parameter Settings
+ * For a Baudrate of 1000kbit/s set the Bit Timings as followed:
 
 ![Bitrate for the ECU](https://github.com/Black-Forest-Formula-Team/VCU-STM32F767ZI/blob/master/img/BitRate_1.png)
