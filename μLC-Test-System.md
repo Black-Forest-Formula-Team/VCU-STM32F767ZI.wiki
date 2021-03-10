@@ -22,6 +22,12 @@ The μLC-Test-System provides two CAN-Channels (CAN0 & CAN1). The followinig des
 [[https://github.com/Black-Forest-Formula-Team/VCU-STM32F767ZI/blob/master/img/pin_assignment.png|width=400px]]
 [[https://github.com/Black-Forest-Formula-Team/VCU-STM32F767ZI/blob/master/img/Aufbau.jpg|width=800px]]
 
+3. Add the CAN-Toolbar in the MicroLC-Software (View-->CAN-->Toolbar)
+4. Set the Baudrate for the CAN-Channel you are using to **1000kbit** (Settings-->CAN0-->Bit Timing)
+5. Set up the CAN-Window to observe the CAN-Channel like this:
+![Set up CAN-Window](https://github.com/Black-Forest-Formula-Team/VCU-STM32F767ZI/blob/master/img/CAN_Window.png)
+
+
 
  
 
