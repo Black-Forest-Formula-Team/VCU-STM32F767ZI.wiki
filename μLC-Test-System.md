@@ -32,4 +32,4 @@ The μLC-Test-System provides two CAN-Channels (CAN0 & CAN1). The followinig des
 6.2 Pinout & Configuration --> Connectivity --> CAN1 --> Parameter Settings
 6.3 For a Baudrate of 1000kbit/s set the Bit Timings as followed:
 
-![Bitrate for the ECU](https://github.com/Black-Forest-Formula-Team/VCU-STM32F767ZI/blob/master/img/BitRate.png)
+![Bitrate for the ECU](https://github.com/Black-Forest-Formula-Team/VCU-STM32F767ZI/blob/master/img/BitRate_1.png)
