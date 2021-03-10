@@ -20,7 +20,7 @@ The μLC-Test-System provides two CAN-Channels (CAN0 & CAN1). The followinig des
 
 
 [[https://github.com/Black-Forest-Formula-Team/VCU-STM32F767ZI/blob/master/img/pin_assignment.png|width=400px]]
-[[https://github.com/Black-Forest-Formula-Team/VCU-STM32F767ZI/blob/master/img/Aufbau.jpg|width=500px]]
+[[https://github.com/Black-Forest-Formula-Team/VCU-STM32F767ZI/blob/master/img/Aufbau.jpg|width=800px]]
 
 
  
