@@ -3,4 +3,10 @@ The μLC-Test-System is a Hardware-in-the-Loop System from Bosch. It is going to
 
 ![MicroLC](https://github.com/Black-Forest-Formula-Team/VCU-STM32F767ZI/blob/master/img/microLC.png)
 
-The μLC-Box is used for 
+# Set up the System
+> 1. Install the MicroLC Software on your Windows PC (You can find it in filr: BFFT-->Elektronik-->MicroLC Test System-->MicroLC-Setup.exe)
+> 2. Connect the μLC-Box by USB with your Computer.
+
+# Testing the CAN-Communication of the ECU
+The μLC-Test-System provides two CAN-Channels (CAN0 & CAN1). 
+
