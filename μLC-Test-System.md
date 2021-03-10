@@ -18,7 +18,7 @@ The μLC-Test-System provides two CAN-Channels (CAN0 & CAN1). The followinig des
 2. Connect the 3.3V, GND, RX, TX of your CAN-transceiver with the ECU
    here is the pin assignment of the STM32-F767ZI:
 
-![Pin assignment for the ECU](https://github.com/Black-Forest-Formula-Team/VCU-STM32F767ZI/blob/master/img/pin_assignment.png | width=100px)
+![Pin assignment for the ECU | width=100px ](https://github.com/Black-Forest-Formula-Team/VCU-STM32F767ZI/blob/master/img/pin_assignment.png)
 
  
 
