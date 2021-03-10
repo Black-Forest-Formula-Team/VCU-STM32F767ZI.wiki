@@ -16,9 +16,11 @@ The μLC-Test-System provides two CAN-Channels (CAN0 & CAN1). The followinig des
 
 1. Connect the CAN High and CAN Low inputports of the μLC-Box with the CAN H and CAN L Pins of your CAN transceiver.
 2. Connect the 3.3V, GND, RX, TX of your CAN-transceiver with the ECU
-   here is the pin assignment of the STM32-F767ZI:
+   here is the pin assignment of the STM32-F767ZI and the test set-up:
+
 
 [[https://github.com/Black-Forest-Formula-Team/VCU-STM32F767ZI/blob/master/img/pin_assignment.png|width=400px]]
+[[https://github.com/Black-Forest-Formula-Team/VCU-STM32F767ZI/blob/master/img/Aufbau.jpg|width=400px]]
 
 
  
