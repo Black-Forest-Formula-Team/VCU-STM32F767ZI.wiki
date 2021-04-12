@@ -5,6 +5,7 @@
 
 [[Home]] *|* 
 [[About|00.0 About]] *|*
+[[Coding Conventions|00.3 Coding Conventions]] *|*
 [[VCU Setup| 01.0 VCU Setup STM32F767ZI ]]
 
   <a href="https://blackforestformula.hs-offenburg.de/">
