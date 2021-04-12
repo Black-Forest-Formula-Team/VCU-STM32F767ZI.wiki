@@ -10,7 +10,7 @@ bool bIsMaxValue(int32_t s32EnteredValue);
 ```
 --------------
 
-
+## Global Variables
 Global project variables must be defined in a c file (f.e. globals.c).
 Better use modul global variables with setter and getter methods for better debuggability.
 
